@@ -1,0 +1,40 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "-5%",
+  "beats": [
+    {"id": "S1.1", "text": "Take any arrow on this grid, and hit it with a matrix. Watch what happens."},
+    {"id": "S1.2", "text": "Almost every arrow gets knocked off its own line. It stretches, but it also turns, and ends up pointing somewhere new."},
+    {"id": "S1.3", "text": "But look closely. A few special arrows don't turn at all. They stay right on the line they started on. They only get longer, or shorter."},
+    {"id": "S1.4", "text": "Why do those directions survive? And how could we find them without guessing? These special arrows are called eigenvectors. In the next five minutes, we'll see what they are, why they exist, and how to calculate them by hand."},
+
+    {"id": "S2.1", "text": "Let's make this precise. Let A be a square matrix. In this video, it's two by two. A nonzero vector v is an eigenvector of A if multiplying by A gives back a scaled copy of v."},
+    {"id": "S2.2", "text": "In symbols: A v equals lambda v. The number lambda is called the eigenvalue. It is the scaling factor."},
+    {"id": "S2.3", "text": "If lambda is three, the vector triples in length. If lambda is one, it stays exactly the same. And if lambda is negative, the vector flips to point the other way, but it still stays on the same line."},
+    {"id": "S2.4", "text": "Notice that v must be nonzero. The zero vector satisfies this equation for every lambda, so it tells us nothing."},
+    {"id": "S2.5", "text": "By the end of this video, you'll be able to explain why eigenvectors are the directions a matrix only stretches, and find them for any two by two matrix."},
+
+    {"id": "S3.1", "text": "Here's our matrix for the whole video. A equals two, one, one, two. Remember, the columns of a matrix tell us where the basis vectors land."},
+    {"id": "S3.2", "text": "So i hat, which is one zero, moves to two one. And j hat, which is zero one, moves to one two."},
+    {"id": "S3.3", "text": "Now let's apply A to the whole grid, and follow the yellow vector, one zero. It lands on two one. It has rotated off its original line. So it is not an eigenvector."},
+    {"id": "S3.4", "text": "Now try the green vector, one one. A sends it to three three. Same line, just three times longer."},
+    {"id": "S3.5", "text": "And the red vector, one minus one, lands exactly on itself. It is stretched by a factor of one."},
+    {"id": "S3.6", "text": "In fact, every vector on the green line gets tripled, and every vector on the red line stays put. These two lines are the eigen-directions of A. But so far, we only spotted them by watching. Let's derive them with algebra."},
+
+    {"id": "S4.1", "text": "Start with A v equals lambda v. Lambda v is the same as lambda times the identity matrix times v. So we can move everything to one side, and get: A minus lambda I, times v, equals zero."},
+    {"id": "S4.2", "text": "Here's the key idea. We want a nonzero v that this matrix sends to zero. If A minus lambda I were invertible, the only solution would be v equals zero. So A minus lambda I must be singular. Its determinant must be zero."},
+    {"id": "S4.3", "text": "For our matrix, A minus lambda I has two minus lambda on the diagonal, and ones off the diagonal."},
+    {"id": "S4.4", "text": "Its determinant is two minus lambda, squared, minus one. Expanding gives lambda squared, minus four lambda, plus three. This factors as lambda minus three, times lambda minus one. So the eigenvalues are three and one."},
+    {"id": "S4.5", "text": "Now find each eigenvector. For lambda equals three, A minus three I is minus one, one, one, minus one. Both rows say the same thing: y equals x. So one eigenvector is one one."},
+    {"id": "S4.6", "text": "For lambda equals one, A minus I is all ones. Both rows say x plus y equals zero. So an eigenvector is one minus one."},
+    {"id": "S4.7", "text": "Finally, check by substitution. A times one one is three three, which is three times one one. And A times one minus one is one minus one. Both check out."},
+
+    {"id": "S5.1", "text": "So what do these numbers mean? Along the green direction, A is just a stretch by three. Along the red direction, it does nothing at all."},
+    {"id": "S5.2", "text": "Any other vector is a mix of these two directions. A stretches the green part three times and leaves the red part alone. That uneven stretch is exactly why other vectors turn."},
+    {"id": "S5.3", "text": "Watch the unit circle. A turns it into an ellipse, whose axes line up exactly with the eigenvectors: three units along the green line, and one unit along the red line."},
+    {"id": "S5.4", "text": "Areas grow by three times one, which is three. That's exactly the determinant of A. And the two eigen-directions are perpendicular, because A is symmetric."},
+
+    {"id": "S6.1", "text": "Three takeaways. One: an eigenvector is a direction that a matrix only stretches, and never turns."},
+    {"id": "S6.2", "text": "Two: the eigenvalue is the stretch factor along that direction."},
+    {"id": "S6.3", "text": "Three: to find them, solve the determinant of A minus lambda I equals zero for lambda, then solve A minus lambda I times v equals zero for v. Thanks for watching."}
+  ]
+}
