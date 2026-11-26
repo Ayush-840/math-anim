@@ -73,10 +73,12 @@ beat, and then waits out whatever time is left of the clip. Animation time is ca
 audio length, so a scene never cuts off a sentence and the next beat's animation cannot start
 while the current sentence is still being spoken.
 
-## AI disclosure
+## Authorship and AI disclosure
 
-- **Storyboard and narration script:** drafted with Claude (Anthropic).
-- **Animation code:** written with an AI coding agent, then reviewed and understood by the student.
+- **Storyboard and narration script:** written by me, `<YOUR NAME>` (see `docs/STORYBOARD.md`
+  and `Storyboard.pdf`). The wording, the numbers, the colour scheme and the beat structure
+  are my own work and are the single source of truth for the whole video.
+- **Animation code:** written with an AI coding agent, then reviewed and understood by me.
 - **Voiceover:** AI-synthesised with `edge-tts` (Microsoft Edge neural text-to-speech), voice `en-US-AndrewNeural`.
 - **Music:** none.
 
